@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Data Science Portfolio">
-    <title>Data Science Portfolio</title>
+    <meta name="description" content="Ryan Stefanic - Data Science & Data Engineering Portfolio">
+    <title>Ryan Stefanic | Data Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="portfolio_styles.css">
 </head>
 <body>
@@ -12,7 +13,7 @@
     <!-- Navigation -->
     <nav>
         <div class="container">
-            <a href="#home" class="logo">DS Portfolio</a>
+            <a href="#home" class="logo">Ryan Stefanic</a>
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -25,9 +26,9 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="container hero-content">
-            <h1>Welcome to My Data Science Portfolio</h1>
-            <p>Showcasing my journey and expertise in Data Science.</p>
-            <a href="#projects" class="btn">Explore My Projects</a>
+            <h1>Data Science & Engineering Portfolio</h1>
+            <p>Transforming complex data into actionable business intelligence.</p>
+            <a href="#projects" class="btn">View My Work</a>
         </div>
     </section>
 
@@ -35,11 +36,11 @@
     <section id="about" class="about">
         <div class="container">
             <div class="about-content">
-                <img src="assets/profile.jpg" alt="Your Profile Picture" class="profile-img">
+                <img src="assets/profile.jpg" alt="Ryan Stefanic" class="profile-img">
                 <div>
                     <h2>About Me</h2>
-                    <p>Hi, I'm Ryan Stefanic, a graduate of The Pennsylvania State University with a B.S. in Applied Data Sciences, focused on Information and Cybersecurity. I am passionate about data science and have extensive experience with machine learning, data visualization, and statistical analysis. I work with Python, R, SQL, HTML, CSS, JavaScript, and various other tools to extract meaningful insights from data.</p>
-                    <p>Check out my work below!</p>
+                    <p>Hi, I'm Ryan Stefanic, a graduate of The Pennsylvania State University with a B.S. in Applied Data Sciences. I specialize in building robust data pipelines and extracting meaningful insights through machine learning and statistical analysis.</p>
+                    <p>I am passionate about the intersection of Data Engineering and Data Science, working with Python, SQL, and R to solve complex problems and drive data-informed decisions.</p>
                 </div>
             </div>
         </div>
@@ -48,44 +49,36 @@
     <!-- Projects Section -->
     <section id="projects" class="projects">
         <div class="container">
-            <h2>My Projects</h2>
+            <h2>Featured Projects</h2>
             <div class="project-grid">
-                <!-- Project 1 -->
+                <!-- Project 1: SQL E-Commerce -->
                 <div class="project">
-                    <img src="assets/EDA2.png" alt="Data Visualization">
-                    <h3>Exploratory Data Analysis</h3>
-                    <p>Exploratory Data Analysis (EDA) is an important step in data science projects.  It helps us understand a dataset's main features, uncover patterns, and find out how differnt variables in data are connected. This process also helps to idenitfy unusual data and outliers which is benefical to know before starting detailed statiscal analysis and creating models.</p>
-                    <a href="https://github.com/ryanstef448/NBA_AGE_PROJECT/tree/main" target="_blank" class="btn">View Project</a>
+                    <img src="assets/SQL Eng.png" alt="SQL E-Commerce Pipeline">
+                    <h3>SQL E-Commerce Pipeline</h3>
+                    <p>An end-to-end SQL data engineering project implementing a Medallion Architecture (Bronze, Silver, Gold). Transforms raw, messy e-commerce data into a cleaned Star Schema optimized for BI, featuring advanced T-SQL techniques like window functions and pre-calculated fact tables.</p>
+                    <a href="https://github.com/ryanstef448/SQL_ecommerce" target="_blank" class="btn">View Project</a>
                 </div>
-                <!-- Project 2 -->
+                <!-- Project 2: Heart Attack Prediction -->
                 <div class="project">
-                    <img src="assets/visual-analytics.jpeg" alt="Data Visualization">
-                    <h3>Visual Analytics</h3>
-                    <p>With this project I created a diverse array of data visualizations about NBA players.  The ability to transform large and complex datasets into visualizations makes it easy to comprehend patterns and trends from data.  The use of bar charts, line graphs, heat maps, and scatter plots can help bridge the gap between the raw data and meaningful insights.</p>
-                    <a href="https://github.com/ryanstef448/Data_Visualizations-/blob/main/README.md" target="_blank" class="btn">View Project</a>
-                </div>
-                <!-- Project 3 -->
-                <div class="project">
-                    <img src="assets/machine-learning.jpg" alt="Machine Learning">
-                    <h3>Predicting Movie Ratings</h3>
-                    <p>This project explores how machine learning can be used to predict movie ratings based on various features like budget, revenue, and popularity. By applying Principal Component Analysis (PCA), the study identifies key factors that influence ratings and simplifies the dataset for better model performance. The ML model is tested with and without PCA to assess its impact on prediction accuracy.</p>
-                    <a href="https://github.com/ryanstef448/Predicting_Movie_Rating" target="_blank" class="btn">View Project</a>
-                </div>
-                <!-- Project 4 -->
-                <div class="project">
-                    <img src="assets/data-analytics.png" alt="Natural Language Processing">
-                    <h3>Disaster Tweet Classification</h3>
-                    <p>This project leverages Natural Language Processing (NLP) to classify tweets as real-time disaster reports or non-emergency communications. By employing Word2Vec embeddings and TF-IDF vectorization coupled with a tuned Logistic Regression model, the system achieves high recall in identifying critical events from social media noise.</p>
-                    <a href="https://github.com/ryanstef448/disaster-tweet-classification" target="_blank" class="btn">View Project</a>
-                </div>
-                <!-- Project 5 -->
-                <div class="project">
-                    <img src="assets/data-analysis.png" alt="Heart Attack Prediction">
+                    <img src="assets/HeartPrediction.png" alt="Heart Attack Prediction">
                     <h3>Heart Attack Prediction</h3>
-                    <p>This project utilizes an ensemble learning approach to predict the risk of heart disease. By combining multiple algorithms—including Random Forest, SVM, and XGBoost—into a soft-voting classifier, the model provides robust clinical risk assessments. Advanced feature engineering and data cleaning techniques were employed to maximize predictive reliability.</p>
+                    <p>This project utilizes an ensemble learning approach to predict the risk of heart disease. By combining multiple algorithms—including Random Forest, SVM, and XGBoost—into a soft-voting classifier, the model provides robust clinical risk assessments with advanced feature engineering.</p>
                     <a href="https://github.com/ryanstef448/Heart-Attack-Prediction" target="_blank" class="btn">View Project</a>
                 </div>
-                <!-- Add more projects as needed -->
+                <!-- Project 3: Disaster Tweet Classification -->
+                <div class="project">
+                    <img src="assets/TweetClassification.png" alt="Disaster Tweet Classification">
+                    <h3>Disaster Tweet Classification</h3>
+                    <p>Leveraging Natural Language Processing (NLP) to classify tweets as real-time disaster reports. Employs Word2Vec embeddings and TF-IDF vectorization with a tuned Logistic Regression model to identify critical events from social media noise.</p>
+                    <a href="https://github.com/ryanstef448/disaster-tweet-classification" target="_blank" class="btn">View Project</a>
+                </div>
+                <!-- Project 4: Predicting Movie Ratings -->
+                <div class="project">
+                    <img src="assets/machine-learning.jpg" alt="Predicting Movie Ratings">
+                    <h3>Predicting Movie Ratings</h3>
+                    <p>Explores machine learning to predict movie ratings based on budget, revenue, and popularity. Applies Principal Component Analysis (PCA) to identify key factors and simplify the dataset, comparing model performance with and without dimensional reduction.</p>
+                    <a href="https://github.com/ryanstef448/Predicting_Movie_Rating" target="_blank" class="btn">View Project</a>
+                </div>
             </div>
         </div>
     </section>
@@ -93,16 +86,36 @@
     <!-- Skills Section -->
     <section id="skills" class="skills">
         <div class="container">
-            <h2>Skills</h2>
-            <ul class="skills-list">
-                <li>Python</li>
-                <li>Machine Learning</li>
-                <li>Data Visualization (Matplotlib, Seaborn)</li>
-                <li>SQL</li>
-                <li>HTML/CSS</li>
-                <li>Natural Language Processing</li>
-                <!-- Add more skills as needed -->
-            </ul>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages & Tools</h3>
+                    <ul>
+                        <li>Python (Pandas, Scikit-Learn)</li>
+                        <li>SQL (T-SQL, PostgreSQL)</li>
+                        <li>R (Statistical Analysis)</li>
+                        <li>HTML / CSS / JavaScript</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Data Engineering</h3>
+                    <ul>
+                        <li>Medallion Architecture</li>
+                        <li>ETL Pipeline Development</li>
+                        <li>Data Modeling (Star Schema)</li>
+                        <li>Data Quality & Sanitization</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Data Science</h3>
+                    <ul>
+                        <li>Machine Learning (Ensemble)</li>
+                        <li>Natural Language Processing</li>
+                        <li>Dimensionality Reduction (PCA)</li>
+                        <li>Data Visualization (Seaborn)</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </section>
 
