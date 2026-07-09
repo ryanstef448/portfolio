@@ -10,10 +10,11 @@ Welcome to my personal portfolio! This repository contains the source code for m
 - **Contact**: How to reach me for collaborations or inquiries.
 
 ## Featured Projects
-1. **Disaster Tweet Classification**: Using NLP to identify emergency situations from social media.
-2. **Predicting Movie Ratings**: Applying PCA and XGBoost to predict audience ratings.
-3. **Visual Analytics**: Transforming complex datasets into intuitive visualizations.
-4. **Exploratory Data Analysis**: Uncovering patterns and insights in diverse datasets.
+1. **SQL E-Commerce Pipeline**: Implementing a Medallion Architecture (Bronze, Silver, Gold) to build a cleaned Star Schema optimized for BI.
+2. **Heart Attack Prediction**: Using an ensemble learning approach to predict the risk of heart disease with robust clinical risk assessments.
+3. **Disaster Tweet Classification**: Using NLP and a tuned Logistic Regression model to identify real-time disaster reports from tweets.
+4. **Predicting Movie Ratings**: Applying Principal Component Analysis (PCA) and ML models to predict movie ratings.
+5. **Quantitative Risk & ML Pipeline**: Ingesting market data, classifying regimes with KMeans, calculating VaR & ES, and visualizing results in Power BI.
 
 ## Technologies Used
 - HTML5
