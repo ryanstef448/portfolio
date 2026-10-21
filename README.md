@@ -15,6 +15,7 @@ Welcome to my personal portfolio! This repository contains the source code for m
 3. **Disaster Tweet Classification**: Using NLP and a tuned Logistic Regression model to identify real-time disaster reports from tweets.
 4. **Predicting Movie Ratings**: Applying Principal Component Analysis (PCA) and ML models to predict movie ratings.
 5. **Quantitative Risk & ML Pipeline**: Ingesting market data, classifying regimes with KMeans, calculating VaR & ES, and visualizing results in Power BI.
+6. **Lift Off**: Full-stack fitness and nutrition tracking app with multi-profile support, macro & calorie monitoring, and progressive overload analytics with Chart.js.
 
 ## Technologies Used
 - HTML5
