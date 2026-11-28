@@ -1,25 +1,26 @@
-function toggleMenu() {
-    const menu =document.querySelector(".menu-links"); 
-    const icon =document.querySelector(".hamburger-icon");
-    menu.classList.toggle("open");
-    icon.classList.toggle("open");
+// Mobile navigation toggle
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.getElementById('nav-links');
+
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+        menuToggle.innerHTML = isOpen ? '<i class="fas fa-xmark"></i>' : '<i class="fas fa-bars"></i>';
+    });
+
+    // Close the menu after a link is chosen
+    navLinks.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Open menu');
+            menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+        });
+    });
 }
 
-function sendMail() {
-    var params = {
-        name : document.getElementById("name").value,
-        email : document.getElementById("email").value,
-        message : document.getElementById("message").value
-    }
-
-    emailjs
-    .send("service_20pigze", "template_jm79tde", params)
-    .then((res) => {
-       document.getElementById("name").value = "";
-       document.getElementById("email").value = "";
-       document.getElementById("message").value = "";
-       console.log(res);
-       alert("Message sent successfully!");
-    })
-    .catch((err) => console.log(err));
-}
+// Keep the footer year current
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();

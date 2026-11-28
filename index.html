@@ -3,9 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ryan Stefanic - Data Science & Data Engineering Portfolio">
-    <title>Ryan Stefanic | Data Portfolio</title>
+    <meta name="description" content="Ryan Stefanic - Data Scientist and Data Engineer. Penn State Applied Data Sciences graduate building data pipelines, machine learning models, and analytics dashboards.">
+    <title>Ryan Stefanic | Data Science & Engineering</title>
+
+    <!-- Social preview (LinkedIn, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ryan Stefanic | Data Science & Engineering">
+    <meta property="og:description" content="Data pipelines, machine learning, and analytics projects by Ryan Stefanic.">
+    <meta property="og:image" content="assets/profile.jpg">
+
+    <link rel="icon" type="image/png" href="assets/Portfolio_Logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="portfolio_styles.css">
 </head>
 <body>
@@ -14,7 +23,10 @@
     <nav>
         <div class="container">
             <a href="#home" class="logo">Ryan Stefanic</a>
-            <ul>
+            <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -26,9 +38,14 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="container hero-content">
-            <h1>Data Science & Engineering Portfolio</h1>
-            <p>Transforming complex data into actionable business intelligence.</p>
-            <a href="#projects" class="btn">View My Work</a>
+            <p class="hero-eyebrow">Hi, I'm</p>
+            <h1>Ryan Stefanic</h1>
+            <p class="hero-role">Data Scientist &amp; Data Engineer &middot; Penn State Applied Data Sciences</p>
+            <p class="hero-tagline">I build data pipelines and machine learning models that turn messy data into decisions.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
         </div>
     </section>
 
@@ -36,11 +53,27 @@
     <section id="about" class="about">
         <div class="container">
             <div class="about-content">
-                <img src="assets/profile.jpg" alt="Ryan Stefanic" class="profile-img">
+                <img src="assets/profile.jpg" alt="Portrait of Ryan Stefanic" class="profile-img">
                 <div>
                     <h2>About Me</h2>
-                    <p>Hi, I'm Ryan Stefanic, a graduate of The Pennsylvania State University with a B.S. in Applied Data Sciences. I specialize in building robust data pipelines and extracting meaningful insights through machine learning and statistical analysis.</p>
-                    <p>I am passionate about the intersection of Data Engineering and Data Science, working with Python, SQL, and R to solve complex problems and drive data-informed decisions.</p>
+                    <p class="about-lead">I got into data the way a lot of people do: by arguing about basketball.</p>
+                    <p>Box scores only told part of the story, so I started digging into advanced stats like true shooting percentage, usage rate, PER, and on/off plus-minus. I wanted to know <em>why</em> some players helped their teams win more than their points per game suggested. Answering that meant cleaning data, building models, and testing my assumptions. That curiosity led me to a B.S. in Applied Data Sciences at The Pennsylvania State University, and eventually to my own NBA player usage analysis.</p>
+                    <p>Today I work across the full data lifecycle. I design ETL pipelines and star-schema models in SQL, build machine learning models in Python and R, and present results in dashboards that stakeholders can act on. You can see that range in my projects below, from a medallion-architecture warehouse to a market-regime risk model to a full-stack fitness app.</p>
+
+                    <ul class="about-facts">
+                        <li><i class="fas fa-graduation-cap"></i> B.S. Applied Data Sciences, Penn State</li>
+                        <li><i class="fas fa-basketball"></i> Sports analytics enthusiast</li>
+                        <li><i class="fas fa-circle-check"></i> Open to work &middot; remote or on-site</li>
+                    </ul>
+
+                    <div class="about-actions">
+                        <a href="https://github.com/ryanstef448" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://www.linkedin.com/in/ryan-stefanic-a376b5251" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="mailto:ryan.stefanic1@gmail.com" class="btn btn-outline"><i class="fas fa-envelope"></i> Email</a>
+                        <!-- Add assets/Ryan_Stefanic_Resume.pdf, then uncomment:
+                        <a href="assets/Ryan_Stefanic_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline"><i class="fas fa-file-arrow-down"></i> Resume</a>
+                        -->
+                    </div>
                 </div>
             </div>
         </div>
@@ -51,48 +84,80 @@
         <div class="container">
             <h2>Featured Projects</h2>
             <div class="project-grid">
-                <!-- Project 1: SQL E-Commerce -->
-                <div class="project">
-                    <img src="assets/SQL Eng.png" alt="SQL E-Commerce Pipeline">
-                    <h3>SQL E-Commerce Pipeline</h3>
-                    <p>An end-to-end SQL data engineering project implementing a Medallion Architecture (Bronze, Silver, Gold). Transforms raw, messy e-commerce data into a cleaned Star Schema optimized for BI, featuring advanced T-SQL techniques like window functions and pre-calculated fact tables.</p>
-                    <a href="https://github.com/ryanstef448/SQL_ecommerce" target="_blank" class="btn">View Project</a>
-                </div>
-                <!-- Project 2: Heart Attack Prediction -->
-                <div class="project">
-                    <img src="assets/HeartPrediction.png" alt="Heart Attack Prediction">
-                    <h3>Heart Attack Prediction</h3>
-                    <p>This project utilizes an ensemble learning approach to predict the risk of heart disease. By combining multiple algorithms—including Random Forest, SVM, and XGBoost—into a soft-voting classifier, the model provides robust clinical risk assessments with advanced feature engineering.</p>
-                    <a href="https://github.com/ryanstef448/Heart-Attack-Prediction" target="_blank" class="btn">View Project</a>
-                </div>
-                <!-- Project 3: Disaster Tweet Classification -->
-                <div class="project">
-                    <img src="assets/TweetClassification.png" alt="Disaster Tweet Classification">
-                    <h3>Disaster Tweet Classification</h3>
-                    <p>Leveraging Natural Language Processing (NLP) to classify tweets as real-time disaster reports. Employs Word2Vec embeddings and TF-IDF vectorization with a tuned Logistic Regression model to identify critical events from social media noise.</p>
-                    <a href="https://github.com/ryanstef448/disaster-tweet-classification" target="_blank" class="btn">View Project</a>
-                </div>
-                <!-- Project 4: Predicting Movie Ratings -->
-                <div class="project">
-                    <img src="assets/machine-learning.jpg" alt="Predicting Movie Ratings">
-                    <h3>Predicting Movie Ratings</h3>
-                    <p>Explores machine learning to predict movie ratings based on budget, revenue, and popularity. Applies Principal Component Analysis (PCA) to identify key factors and simplify the dataset, comparing model performance with and without dimensional reduction.</p>
-                    <a href="https://github.com/ryanstef448/Predicting_Movie_Rating" target="_blank" class="btn">View Project</a>
-                </div>
-                <!-- Project 5: Quantitative Risk & ML Pipeline -->
-                <div class="project">
-                    <img src="assets/AI-Stock-Market-Concept.jpg" alt="Quantitative Risk & ML Pipeline">
-                    <h3>Quantitative Risk & ML Pipeline</h3>
-                    <p>An end-to-end quantitative finance and machine learning pipeline that ingests historical market data and classifies market regimes using unsupervised KMeans clustering. Calculates key portfolio-level risk analytics, including Value at Risk (VaR) and Expected Shortfall (ES), and integrates all metrics into a local SQLite database for interactive Power BI dashboard visualization.</p>
-                    <a href="https://github.com/ryanstef448/risk-ml-pipeline" target="_blank" class="btn">View Project</a>
-                </div>
-                <!-- Project 6: Lift Off -->
-                <div class="project">
-                    <img src="assets/Dumbell.jpg" alt="Lift Off - Fitness & Nutrition Tracker">
-                    <h3>Lift Off</h3>
-                    <p>A full-stack fitness and nutrition tracking application built with React, Express, and SQLite. Features multi-profile management, daily macronutrient and calorie monitoring against personal targets, progressive overload tracking with PR analytics and interactive Chart.js visualizations, and body weight history logging.</p>
-                    <a href="https://github.com/ryanstef448/LiftApp" target="_blank" class="btn">View Project</a>
-                </div>
+                <!-- Quantitative Risk & ML Pipeline -->
+                <article class="project">
+                    <img src="assets/AI-Stock-Market-Concept.jpg" alt="Stock market chart representing the quantitative risk pipeline">
+                    <div class="project-content">
+                        <h3>Quantitative Risk &amp; ML Pipeline</h3>
+                        <p>End-to-end pipeline that ingests market data for SPY, QQQ, TLT, and GLD, classifies market regimes with KMeans clustering, and computes portfolio Value at Risk and Expected Shortfall for each regime. Results load into SQLite and feed an interactive Power BI dashboard.</p>
+                        <p class="metric"><i class="fas fa-chart-line"></i> High-volatility regime: 95% VaR &minus;1.21%, ES &minus;1.79%</p>
+                        <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>KMeans</li><li>SQLite</li><li>Power BI</li></ul>
+                        <a href="https://github.com/ryanstef448/risk-ml-pipeline" target="_blank" rel="noopener" class="btn">View Project</a>
+                    </div>
+                </article>
+                <!-- SQL E-Commerce -->
+                <article class="project">
+                    <img src="assets/SQL Eng.png" alt="Diagram of the SQL e-commerce data pipeline">
+                    <div class="project-content">
+                        <h3>SQL E-Commerce Pipeline</h3>
+                        <p>A Medallion Architecture (Bronze, Silver, Gold) that turns raw, duplicated e-commerce data into a clean star schema built for BI. Includes deduplication with window functions, a persistent fact table, and analytics queries for revenue trends and customer tiering.</p>
+                        <ul class="tags"><li>T-SQL</li><li>Medallion Architecture</li><li>Star Schema</li><li>ETL</li></ul>
+                        <a href="https://github.com/ryanstef448/SQL_ecommerce" target="_blank" rel="noopener" class="btn">View Project</a>
+                    </div>
+                </article>
+                <!-- Lift Off -->
+                <article class="project">
+                    <img src="assets/Dumbell.jpg" alt="Dumbbell representing the Lift Off fitness app">
+                    <div class="project-content">
+                        <h3>Lift Off</h3>
+                        <p>Full-stack fitness and nutrition tracker. Supports multiple user profiles, tracks daily calories and macros against personal goals, and charts progressive overload and body weight over time.</p>
+                        <ul class="tags"><li>React</li><li>Express</li><li>SQLite</li><li>Chart.js</li></ul>
+                        <a href="https://github.com/ryanstef448/LiftApp" target="_blank" rel="noopener" class="btn">View Project</a>
+                    </div>
+                </article>
+                <!-- Heart Attack Prediction -->
+                <article class="project">
+                    <img src="assets/HeartPrediction.png" alt="Heart attack prediction model visualization">
+                    <div class="project-content">
+                        <h3>Heart Attack Prediction</h3>
+                        <p>Soft-voting ensemble of calibrated Random Forest, SVM, Gradient Boosting, XGBoost, and LightGBM models that predicts heart disease risk from clinical features. Uses engineered age-normalized ratios and is evaluated with F1 under 5-fold cross-validation.</p>
+                        <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>XGBoost</li><li>LightGBM</li></ul>
+                        <a href="https://github.com/ryanstef448/Heart-Attack-Prediction" target="_blank" rel="noopener" class="btn">View Project</a>
+                    </div>
+                </article>
+                <!-- Disaster Tweet Classification -->
+                <article class="project">
+                    <img src="assets/TweetClassification.png" alt="Disaster tweet classification word visualization">
+                    <div class="project-content">
+                        <h3>Disaster Tweet Classification</h3>
+                        <p>NLP model that separates real disaster reports from tweets that only use disaster words figuratively. Combines Word2Vec and TF-IDF features with a logistic regression model whose decision threshold is tuned for recall.</p>
+                        <p class="metric"><i class="fas fa-chart-line"></i> 0.85 validation recall on real disaster tweets</p>
+                        <ul class="tags"><li>Python</li><li>NLP</li><li>TF-IDF</li><li>Word2Vec</li></ul>
+                        <a href="https://github.com/ryanstef448/disaster-tweet-classification" target="_blank" rel="noopener" class="btn">View Project</a>
+                    </div>
+                </article>
+                <!-- Predicting Movie Ratings -->
+                <article class="project">
+                    <img src="assets/machine-learning.jpg" alt="Machine learning concept image for the movie rating project">
+                    <div class="project-content">
+                        <h3>Predicting Movie Ratings</h3>
+                        <p>Predicts TMDB movie ratings from budget, revenue, popularity, and release year. Principal Component Analysis reduces noise before XGBoost modeling, and the project compares performance with and without it.</p>
+                        <p class="metric"><i class="fas fa-chart-line"></i> PCA cut RMSE from 1.44 to 0.74</p>
+                        <ul class="tags"><li>R</li><li>PCA</li><li>XGBoost</li></ul>
+                        <a href="https://github.com/ryanstef448/Predicting_Movie_Rating" target="_blank" rel="noopener" class="btn">View Project</a>
+                    </div>
+                </article>
+                <!-- NBA Player Usage Analysis -->
+                <article class="project">
+                    <img class="img-contain" src="assets/NBA_Usage.png" alt="Scatter plot of NBA Box Plus-Minus versus minutes per game, grouped by player height">
+                    <div class="project-content">
+                        <h3>NBA Player Usage Analysis</h3>
+                        <p>Which stats best explain how much coaches use a player? Using NBA seasons from 2000 to 2017 joined with player bios, I engineered minutes per game and tested its relationship with advanced metrics, age, height, and nationality.</p>
+                        <p class="metric"><i class="fas fa-basketball"></i> Win Shares and Box Plus-Minus were the strongest predictors of playing time</p>
+                        <ul class="tags"><li>R</li><li>dplyr</li><li>ggplot2</li><li>Sports Analytics</li></ul>
+                        <a href="https://github.com/ryanstef448/NBA-player-usage-analysis" target="_blank" rel="noopener" class="btn">View Project</a>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
@@ -103,32 +168,33 @@
             <h2>Technical Skills</h2>
             <div class="skills-grid">
                 <div class="skill-category">
-                    <h3>Languages & Tools</h3>
+                    <h3>Languages &amp; Tools</h3>
                     <ul>
-                        <li>Python (Pandas, Scikit-Learn)</li>
+                        <li>Python (Pandas, NumPy, Scikit-learn)</li>
                         <li>SQL (T-SQL, PostgreSQL, SQLite)</li>
                         <li>R (Statistical Analysis)</li>
-                        <li>HTML / CSS / JavaScript</li>
+                        <li>JavaScript (React, Node/Express)</li>
+                        <li>Git &amp; GitHub</li>
                     </ul>
                 </div>
                 <div class="skill-category">
                     <h3>Data Engineering</h3>
                     <ul>
-                        <li>Medallion Architecture</li>
                         <li>ETL Pipeline Development</li>
+                        <li>Medallion Architecture</li>
                         <li>Data Modeling (Star Schema)</li>
-                        <li>Data Quality & Sanitization</li>
-                        <li>Relational Databases (SQLite, Postgres)</li>
+                        <li>Data Quality &amp; Cleaning</li>
+                        <li>Relational Databases</li>
                     </ul>
                 </div>
                 <div class="skill-category">
                     <h3>Data Science</h3>
                     <ul>
-                        <li>Machine Learning (Ensemble, KMeans)</li>
+                        <li>Machine Learning (Ensembles, XGBoost, KMeans)</li>
                         <li>Natural Language Processing</li>
                         <li>Dimensionality Reduction (PCA)</li>
                         <li>Quantitative Risk Modeling (VaR, ES)</li>
-                        <li>Data Visualization (Seaborn, Power BI)</li>
+                        <li>Data Visualization (Matplotlib, Seaborn, Power BI)</li>
                     </ul>
                 </div>
             </div>
@@ -138,22 +204,18 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2>Contact Me</h2>
-            <p>If you have any questions or want to collaborate on a project, feel free to reach out!</p>
+            <h2>Let's Talk</h2>
+            <p>I'm currently looking for data roles. If you're hiring or want to talk about a project, I'd love to hear from you.</p>
             <div class="contact-info">
-                <div class="info-item">
-                     <i class="fas fa-map-marker-alt"></i>
-                     <p>The Pennsylvania State University or Remote Work</p>
-                </div>
-                <div class="info-item">
-                     <i class="fas fa-envelope"></i>
-                     <a href="mailto:ryan.stefanic1@gmail.com">ryan.stefanic1@gmail.com</a>
-                </div>
-                <div class="info-item">
-                     <a href="https://www.linkedin.com/in/ryan-stefanic-a376b5251" target="_blank">
-                         <img src="./assets/linkedin.png" alt="LinkedIn Icon" class="icon contact-icon" />
-                     </a>
-                </div>
+                <a class="info-item" href="mailto:ryan.stefanic1@gmail.com">
+                    <i class="fas fa-envelope"></i> ryan.stefanic1@gmail.com
+                </a>
+                <a class="info-item" href="https://www.linkedin.com/in/ryan-stefanic-a376b5251" target="_blank" rel="noopener">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a class="info-item" href="https://github.com/ryanstef448" target="_blank" rel="noopener">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
             </div>
         </div>
     </section>
@@ -161,9 +223,15 @@
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2025 Ryan Stefanic. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/ryanstef448" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/ryan-stefanic-a376b5251" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:ryan.stefanic1@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>&copy; <span id="year">2026</span> Ryan Stefanic. All Rights Reserved.</p>
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

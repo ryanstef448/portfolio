@@ -4,7 +4,7 @@ Welcome to my personal portfolio! This repository contains the source code for m
 
 ## Sections
 - **Home**: A brief introduction and welcome.
-- **About Me**: My background, education (B.S. in Applied Data Sciences from Penn State University), and passion for data.
+- **About Me**: How I got into data through advanced basketball stats, my education (B.S. in Applied Data Sciences from Penn State University), and what I work on today.
 - **Projects**: A curated list of projects with links to their respective repositories/source code.
 - **Skills**: A summary of my technical toolkit, including Python, SQL, and NLP.
 - **Contact**: How to reach me for collaborations or inquiries.
@@ -16,6 +16,7 @@ Welcome to my personal portfolio! This repository contains the source code for m
 4. **Predicting Movie Ratings**: Applying Principal Component Analysis (PCA) and ML models to predict movie ratings.
 5. **Quantitative Risk & ML Pipeline**: Ingesting market data, classifying regimes with KMeans, calculating VaR & ES, and visualizing results in Power BI.
 6. **Lift Off**: Full-stack fitness and nutrition tracking app with multi-profile support, macro & calorie monitoring, and progressive overload analytics with Chart.js.
+7. **NBA Player Usage Analysis**: R analysis of which stats (Win Shares, Box Plus-Minus, age, height) best explain how much NBA players get used.
 
 ## Technologies Used
 - HTML5
