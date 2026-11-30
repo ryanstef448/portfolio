@@ -84,14 +84,14 @@
         <div class="container">
             <h2>Featured Projects</h2>
             <div class="project-grid">
-                <!-- Quantitative Risk & ML Pipeline -->
+                <!-- Portfolio Risk Pipeline + GenAI Risk Analyst -->
                 <article class="project">
-                    <img src="assets/AI-Stock-Market-Concept.jpg" alt="Stock market chart representing the quantitative risk pipeline">
+                    <img src="assets/AI-Stock-Market-Concept.jpg" alt="Stock market chart representing the portfolio risk pipeline">
                     <div class="project-content">
-                        <h3>Quantitative Risk &amp; ML Pipeline</h3>
-                        <p>End-to-end pipeline that ingests market data for SPY, QQQ, TLT, and GLD, classifies market regimes with KMeans clustering, and computes portfolio Value at Risk and Expected Shortfall for each regime. Results load into SQLite and feed an interactive Power BI dashboard.</p>
-                        <p class="metric"><i class="fas fa-chart-line"></i> High-volatility regime: 95% VaR &minus;1.21%, ES &minus;1.79%</p>
-                        <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>KMeans</li><li>SQLite</li><li>Power BI</li></ul>
+                        <h3>Portfolio Risk Pipeline + GenAI Risk Analyst</h3>
+                        <p>Tested Python package that labels market regimes with walk-forward KMeans (no look-ahead bias) and backtests five VaR / Expected Shortfall models out of sample. A guarded LLM layer built for Gemini / Vertex AI writes risk briefings with RAG, and every number it writes is checked against the database.</p>
+                        <p class="metric"><i class="fas fa-chart-line"></i> Stressed-regime 95% ES 2.43% vs 1.12% in calm markets &middot; 96 tests</p>
+                        <ul class="tags"><li>Python</li><li>Scikit-learn</li><li>SQL</li><li>RAG</li><li>LLM Evals</li><li>Power BI</li></ul>
                         <a href="https://github.com/ryanstef448/risk-ml-pipeline" target="_blank" rel="noopener" class="btn">View Project</a>
                     </div>
                 </article>
@@ -99,9 +99,10 @@
                 <article class="project">
                     <img src="assets/SQL Eng.png" alt="Diagram of the SQL e-commerce data pipeline">
                     <div class="project-content">
-                        <h3>SQL E-Commerce Pipeline</h3>
-                        <p>A Medallion Architecture (Bronze, Silver, Gold) that turns raw, duplicated e-commerce data into a clean star schema built for BI. Includes deduplication with window functions, a persistent fact table, and analytics queries for revenue trends and customer tiering.</p>
-                        <ul class="tags"><li>T-SQL</li><li>Medallion Architecture</li><li>Star Schema</li><li>ETL</li></ul>
+                        <h3>E-Commerce Analytics Warehouse</h3>
+                        <p>dbt + DuckDB medallion warehouse that turns a messy, simulated 590K-row extract into a tested star schema (SCD Type 2 customers, an incremental fact table) and five business marts. Bad records are quarantined with reason codes and checked against a known list of injected defects.</p>
+                        <p class="metric"><i class="fas fa-check-circle"></i> 82 dbt tests &middot; 13/13 injected defect classes caught &middot; revenue reconciled to the cent</p>
+                        <ul class="tags"><li>dbt</li><li>DuckDB</li><li>SQL</li><li>Python</li><li>Data Quality</li><li>Star Schema</li></ul>
                         <a href="https://github.com/ryanstef448/SQL_ecommerce" target="_blank" rel="noopener" class="btn">View Project</a>
                     </div>
                 </article>
@@ -171,7 +172,7 @@
                     <h3>Languages &amp; Tools</h3>
                     <ul>
                         <li>Python (Pandas, NumPy, Scikit-learn)</li>
-                        <li>SQL (T-SQL, PostgreSQL, SQLite)</li>
+                        <li>SQL (T-SQL, PostgreSQL, SQLite, DuckDB)</li>
                         <li>R (Statistical Analysis)</li>
                         <li>JavaScript (React, Node/Express)</li>
                         <li>Git &amp; GitHub</li>
@@ -180,7 +181,7 @@
                 <div class="skill-category">
                     <h3>Data Engineering</h3>
                     <ul>
-                        <li>ETL Pipeline Development</li>
+                        <li>ETL Pipeline Development (dbt)</li>
                         <li>Medallion Architecture</li>
                         <li>Data Modeling (Star Schema)</li>
                         <li>Data Quality &amp; Cleaning</li>
@@ -191,7 +192,7 @@
                     <h3>Data Science</h3>
                     <ul>
                         <li>Machine Learning (Ensembles, XGBoost, KMeans)</li>
-                        <li>Natural Language Processing</li>
+                        <li>Natural Language Processing &amp; LLM Apps (RAG, Guardrails, Evals)</li>
                         <li>Dimensionality Reduction (PCA)</li>
                         <li>Quantitative Risk Modeling (VaR, ES)</li>
                         <li>Data Visualization (Matplotlib, Seaborn, Power BI)</li>
